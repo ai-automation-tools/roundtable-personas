@@ -22,8 +22,7 @@ marks one only the owner can do.
 
 > [!NOTE]
 > **Where we are, 2026-12-28.** The repo is public and the covers are served by GitHub Pages.
-> What's left is the release checklist and the two covers in
-> [#4](https://github.com/ai-automation-tools/roundtable-personas/pull/4).
+> What's left is the release checklist.
 
 ## 🔨 Phase 1: Publish the covers (done 2026-11-27)
 
@@ -35,7 +34,7 @@ marks one only the owner can do.
 
 ## 🚦 Public release
 
-- [ ] `small` Covers for `margaret-thatcher` and `legacy-lenny` published: both URLs return 200 ([#4](https://github.com/ai-automation-tools/roundtable-personas/pull/4))
+- [x] `small` Covers for `margaret-thatcher` and `legacy-lenny` published: both URLs return 200 — done 2026-12-28: [#4](https://github.com/ai-automation-tools/roundtable-personas/pull/4)
 - [ ] CI green on push and PR: a check fails when a file in `covers/` isn't a WebP at most 720px wide with a valid persona slug as its name
 - [ ] `small` README verified against the code from a clean clone, with its URL pattern showing the address Pages serves (`ai-automation-tools.github.io` now redirects to `ai-automation-tools.dev`)
 - [ ] `SECURITY.md`, and a full-history secret scan that comes back clean

@@ -8,6 +8,7 @@
 
 ## 2026-12-28
 
+- Covers for `margaret-thatcher` and `legacy-lenny` (#4). *(Public release)*
 - First [roadmap](ROADMAP.md), written by the Road Map Sweep from the README, git history and PRs. *(Public release)*
 - Live at its URL: a cover returns 200 from `ai-automation-tools.dev/roundtable-personas/`. *(Public release)*
 
